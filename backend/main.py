@@ -1,3 +1,9 @@
+import sys, site
+# Ensure --user installed packages (transformers, torch) are visible to uvicorn workers
+for _sp in site.getusersitepackages() if isinstance(site.getusersitepackages(), list) else [site.getusersitepackages()]:
+    if _sp not in sys.path:
+        sys.path.insert(0, _sp)
+
 import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware

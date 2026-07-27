@@ -70,4 +70,14 @@ export const api = {
     return res.data; // expects { filename, status, path }
   },
 
+  getSamples: async () => {
+    try {
+      const res = await axios.get(`${API_BASE_URL}/sample-list`);
+      return res.data;
+    } catch (e) {
+      console.error('getSamples API error', e);
+      return { samples: ['test_pattern', 'webcam'] };
+    }
+  },
+
 };

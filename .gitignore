@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite
+
+# Caches and logs
+.pytest_cache/
+*.log
+
+# Node.js
+node_modules/
+dist/
+.env*
+!local.env
+
+# Large files / downloaded models / video assets
+videos/*.mp4
+videos/*.avi
+videos/*.webm
+weights/
+**/__pycache__/
